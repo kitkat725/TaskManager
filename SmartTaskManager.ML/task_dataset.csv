@@ -1,0 +1,501 @@
+task_id,category,estimated_duration_minutes,actual_duration_minutes,completion_status,priority,day_of_week_created,delay_days,notes,sentiment,created_date,on_time
+1,Health,45,57.0,1,3,6,4.0,Great way to improve,positive,2024-01-01T00:00:00,0
+2,Work,120,91.0,1,2,4,1.0,Regular project work,neutral,2024-01-02T00:00:00,0
+3,Personal,30,15.0,1,1,3,1.0,Enjoying this personal project,positive,2024-01-03T00:00:00,0
+4,Personal,45,114.0,1,3,2,1.0,Personal errand,neutral,2024-01-04T00:00:00,0
+5,Health,240,45.0,1,1,1,3.0,Standard workout,neutral,2024-01-05T00:00:00,0
+6,Finance,60,79.0,1,1,5,-3.0,Productive planning session,positive,2024-01-06T00:00:00,1
+7,Personal,180,,0,1,6,,Dreading this task,negative,2024-01-07T00:00:00,0
+8,Personal,30,17.0,1,1,4,2.0,Looking forward to it,positive,2024-01-08T00:00:00,0
+9,Finance,30,,0,2,0,,Important financial goal,positive,2024-01-09T00:00:00,0
+10,Finance,60,87.0,1,2,1,2.0,Important financial goal,positive,2024-01-10T00:00:00,0
+11,Finance,90,64.0,1,3,4,0.0,Regular budget check,neutral,2024-01-11T00:00:00,1
+12,Personal,60,,0,3,1,,Enjoying this personal project,positive,2024-01-12T00:00:00,0
+13,Health,120,89.0,1,1,3,-4.0,Routine health task,neutral,2024-01-13T00:00:00,1
+14,Work,60,91.0,1,2,3,0.0,Scheduled task,neutral,2024-01-14T00:00:00,1
+15,Personal,60,78.0,1,2,3,-1.0,Feeling unmotivated,negative,2024-01-15T00:00:00,1
+16,Finance,180,235.0,1,3,0,2.0,Important financial goal,positive,2024-01-16T00:00:00,0
+17,Work,45,15.0,1,2,5,-1.0,Great opportunity to make progress,positive,2024-01-17T00:00:00,1
+18,Health,90,76.0,1,2,0,0.0,Motivated and energized,positive,2024-01-18T00:00:00,1
+19,Personal,30,,0,3,2,,Regular activity,neutral,2024-01-19T00:00:00,0
+20,Finance,60,55.0,1,1,3,0.0,Routine bill payment,neutral,2024-01-20T00:00:00,1
+21,Finance,30,,0,2,4,,Routine bill payment,neutral,2024-01-21T00:00:00,0
+22,Personal,30,,0,2,3,,Regular chore,neutral,2024-01-22T00:00:00,0
+23,Work,60,85.0,1,3,3,-2.0,Scheduled task,neutral,2024-01-23T00:00:00,1
+24,Work,60,,0,2,5,,Standard deliverable,neutral,2024-01-24T00:00:00,0
+25,Finance,480,418.0,1,1,0,0.0,Worried about finances,negative,2024-01-25T00:00:00,1
+26,Finance,60,53.0,1,2,2,0.0,Financial concerns,negative,2024-01-26T00:00:00,1
+27,Health,120,196.0,1,3,5,0.0,Regular habit,neutral,2024-01-27T00:00:00,1
+28,Work,120,46.0,1,2,4,-1.0,Standard deliverable,neutral,2024-01-28T00:00:00,1
+29,Work,90,39.0,1,2,5,-2.0,Frustrated with this task,negative,2024-01-29T00:00:00,1
+30,Health,90,,0,3,5,,Standard workout,neutral,2024-01-30T00:00:00,0
+31,Finance,45,,0,3,0,,Stressful financial task,negative,2024-01-31T00:00:00,0
+32,Work,180,177.0,1,2,4,0.0,This is overwhelming,negative,2024-02-01T00:00:00,1
+33,Finance,60,86.0,1,3,6,0.0,Positive steps forward,positive,2024-02-02T00:00:00,1
+34,Health,240,15.0,1,3,1,0.0,Not feeling motivated for exercise,negative,2024-02-03T00:00:00,1
+35,Finance,120,51.0,1,2,4,-2.0,Productive planning session,positive,2024-02-04T00:00:00,1
+36,Work,30,15.0,1,1,3,3.0,Difficult project ahead,negative,2024-02-05T00:00:00,0
+37,Health,60,89.0,1,2,6,-3.0,Positive health commitment,positive,2024-02-06T00:00:00,1
+38,Work,180,309.0,1,3,1,-1.0,Excited to work on this important project!,positive,2024-02-07T00:00:00,1
+39,Finance,45,74.0,1,3,3,-1.0,Standard financial review,neutral,2024-02-08T00:00:00,1
+40,Health,30,,0,1,1,,Feeling good about this workout,positive,2024-02-09T00:00:00,0
+41,Finance,60,36.0,1,2,0,4.0,Regular budget check,neutral,2024-02-10T00:00:00,0
+42,Personal,45,48.0,1,1,6,1.0,Personal errand,neutral,2024-02-11T00:00:00,0
+43,Health,90,65.0,1,1,5,0.0,Struggling with commitment,negative,2024-02-12T00:00:00,1
+44,Work,30,15.0,1,2,5,-3.0,Regular project work,neutral,2024-02-13T00:00:00,1
+45,Personal,180,180.0,1,3,4,2.0,Looking forward to it,positive,2024-02-14T00:00:00,0
+46,Finance,30,39.0,1,2,1,0.0,Regular financial task,neutral,2024-02-15T00:00:00,1
+47,Work,180,302.0,1,3,2,1.0,Excited to work on this important project!,positive,2024-02-16T00:00:00,0
+48,Finance,30,33.0,1,1,4,-1.0,Stressful financial task,negative,2024-02-17T00:00:00,1
+49,Personal,60,72.0,1,3,4,-2.0,Fun activity to look forward to,positive,2024-02-18T00:00:00,1
+50,Work,90,180.0,1,3,2,-5.0,Regular project work,neutral,2024-02-19T00:00:00,1
+51,Work,60,115.0,1,3,0,-1.0,Excited to work on this important project!,positive,2024-02-20T00:00:00,1
+52,Personal,60,42.0,1,2,4,0.0,Dreading this task,negative,2024-02-21T00:00:00,1
+53,Work,240,251.0,1,2,4,1.0,This will be productive work,positive,2024-02-22T00:00:00,0
+54,Work,45,,0,2,0,,Difficult project ahead,negative,2024-02-23T00:00:00,0
+55,Work,30,34.0,1,1,1,2.0,Excited to work on this important project!,positive,2024-02-24T00:00:00,0
+56,Work,90,79.0,1,2,5,-2.0,Struggling with motivation,negative,2024-02-25T00:00:00,1
+57,Health,240,214.0,1,2,2,-1.0,Regular habit,neutral,2024-02-26T00:00:00,1
+58,Finance,180,,0,3,2,,Routine bill payment,neutral,2024-02-27T00:00:00,0
+59,Work,60,,0,2,3,,Frustrated with this task,negative,2024-02-28T00:00:00,0
+60,Work,30,,0,2,3,,Great opportunity to make progress,positive,2024-02-29T00:00:00,0
+61,Health,90,168.0,1,3,4,2.0,Standard workout,neutral,2024-03-01T00:00:00,0
+62,Finance,240,113.0,1,3,1,0.0,Positive steps forward,positive,2024-03-02T00:00:00,1
+63,Finance,90,,0,2,3,,Important financial goal,positive,2024-03-03T00:00:00,0
+64,Personal,240,274.0,1,1,4,-3.0,Procrastinating on this one,negative,2024-03-04T00:00:00,1
+65,Health,30,51.0,1,1,0,1.0,Positive health commitment,positive,2024-03-05T00:00:00,0
+66,Health,180,178.0,1,2,0,-7.0,Great way to improve,positive,2024-03-06T00:00:00,1
+67,Health,180,,0,3,5,,Feeling sluggish,negative,2024-03-07T00:00:00,0
+68,Work,120,22.0,1,3,0,-1.0,Frustrated with this task,negative,2024-03-08T00:00:00,1
+69,Finance,120,27.0,1,2,1,3.0,Routine bill payment,neutral,2024-03-09T00:00:00,0
+70,Personal,60,39.0,1,3,4,7.0,Regular activity,neutral,2024-03-10T00:00:00,0
+71,Health,30,15.0,1,2,6,4.0,Regular exercise,neutral,2024-03-11T00:00:00,0
+72,Personal,240,266.0,1,2,4,-5.0,Looking forward to it,positive,2024-03-12T00:00:00,1
+73,Work,60,71.0,1,2,4,0.0,Great opportunity to make progress,positive,2024-03-13T00:00:00,1
+74,Finance,90,195.0,1,2,3,-3.0,Productive planning session,positive,2024-03-14T00:00:00,1
+75,Work,60,24.0,1,3,2,1.0,Struggling with motivation,negative,2024-03-15T00:00:00,0
+76,Finance,30,55.0,1,2,5,7.0,Positive steps forward,positive,2024-03-16T00:00:00,0
+77,Personal,30,37.0,1,2,5,3.0,Looking forward to it,positive,2024-03-17T00:00:00,0
+78,Work,180,,0,1,6,,Looking forward to completing this task,positive,2024-03-18T00:00:00,0
+79,Personal,60,36.0,1,2,4,1.0,Feeling unmotivated,negative,2024-03-19T00:00:00,0
+80,Health,180,123.0,1,1,2,-2.0,Positive health commitment,positive,2024-03-20T00:00:00,1
+81,Health,45,24.0,1,2,3,-2.0,Routine health task,neutral,2024-03-21T00:00:00,1
+82,Health,60,24.0,1,2,5,4.0,Standard workout,neutral,2024-03-22T00:00:00,0
+83,Personal,60,76.0,1,2,1,0.0,Fun activity to look forward to,positive,2024-03-23T00:00:00,1
+84,Work,45,15.0,1,1,3,2.0,Looking forward to completing this task,positive,2024-03-24T00:00:00,0
+85,Work,120,128.0,1,2,1,6.0,This will be productive work,positive,2024-03-25T00:00:00,0
+86,Work,60,98.0,1,1,0,0.0,Regular project work,neutral,2024-03-26T00:00:00,1
+87,Finance,90,,0,1,4,,Regular financial task,neutral,2024-03-27T00:00:00,0
+88,Personal,30,45.0,1,2,4,-1.0,Fun activity to look forward to,positive,2024-03-28T00:00:00,1
+89,Health,90,,0,2,3,,Reluctant to start,negative,2024-03-29T00:00:00,0
+90,Work,240,262.0,1,3,2,0.0,Excited to work on this important project!,positive,2024-03-30T00:00:00,1
+91,Finance,120,,0,3,2,,Important financial goal,positive,2024-03-31T00:00:00,0
+92,Health,90,129.0,1,2,6,0.0,Regular habit,neutral,2024-04-01T00:00:00,1
+93,Health,90,179.0,1,2,6,-4.0,Positive health commitment,positive,2024-04-02T00:00:00,1
+94,Work,90,15.0,1,3,6,3.0,Frustrated with this task,negative,2024-04-03T00:00:00,0
+95,Finance,90,142.0,1,3,3,2.0,Routine bill payment,neutral,2024-04-04T00:00:00,0
+96,Work,60,106.0,1,3,6,-1.0,Routine work task,neutral,2024-04-05T00:00:00,1
+97,Personal,90,151.0,1,1,3,1.0,Enjoying this personal project,positive,2024-04-06T00:00:00,0
+98,Finance,60,79.0,1,2,4,0.0,Positive steps forward,positive,2024-04-07T00:00:00,1
+99,Work,120,,0,2,4,,Difficult project ahead,negative,2024-04-08T00:00:00,0
+100,Health,90,97.0,1,1,5,0.0,Great way to improve,positive,2024-04-09T00:00:00,1
+101,Personal,60,43.0,1,3,2,-5.0,Fun activity to look forward to,positive,2024-04-10T00:00:00,1
+102,Personal,30,57.0,1,3,6,3.0,Feeling unmotivated,negative,2024-04-11T00:00:00,0
+103,Personal,240,210.0,1,2,2,-3.0,Motivated to finish this,positive,2024-04-12T00:00:00,1
+104,Finance,240,222.0,1,2,6,-2.0,Important financial goal,positive,2024-04-13T00:00:00,1
+105,Health,60,34.0,1,3,5,7.0,Motivated and energized,positive,2024-04-14T00:00:00,0
+106,Health,180,185.0,1,2,4,-4.0,Feeling sluggish,negative,2024-04-15T00:00:00,1
+107,Personal,120,207.0,1,2,5,-6.0,Routine task,neutral,2024-04-16T00:00:00,1
+108,Finance,180,,0,1,1,,Positive steps forward,positive,2024-04-17T00:00:00,0
+109,Personal,30,37.0,1,2,0,-2.0,Routine task,neutral,2024-04-18T00:00:00,1
+110,Finance,90,28.0,1,1,2,3.0,Standard financial review,neutral,2024-04-19T00:00:00,0
+111,Finance,45,,0,1,3,,Stressful financial task,negative,2024-04-20T00:00:00,0
+112,Work,60,73.0,1,2,1,-5.0,This is overwhelming,negative,2024-04-21T00:00:00,1
+113,Work,60,112.0,1,2,6,3.0,Excited to work on this important project!,positive,2024-04-22T00:00:00,0
+114,Finance,240,,0,2,0,,Financial concerns,negative,2024-04-23T00:00:00,0
+115,Health,120,93.0,1,3,1,0.0,Standard workout,neutral,2024-04-24T00:00:00,1
+116,Work,180,181.0,1,1,6,1.0,Regular project work,neutral,2024-04-25T00:00:00,0
+117,Personal,180,111.0,1,2,5,0.0,Feeling unmotivated,negative,2024-04-26T00:00:00,1
+118,Work,30,49.0,1,1,6,4.0,Routine work task,neutral,2024-04-27T00:00:00,0
+119,Personal,120,,0,2,0,,Looking forward to it,positive,2024-04-28T00:00:00,0
+120,Health,60,30.0,1,2,3,-2.0,Routine health task,neutral,2024-04-29T00:00:00,1
+121,Health,240,366.0,1,2,0,0.0,Great way to improve,positive,2024-04-30T00:00:00,1
+122,Health,240,15.0,1,3,0,-1.0,Feeling good about this workout,positive,2024-05-01T00:00:00,1
+123,Work,120,134.0,1,2,6,2.0,Frustrated with this task,negative,2024-05-02T00:00:00,0
+124,Personal,90,63.0,1,2,2,2.0,Regular activity,neutral,2024-05-03T00:00:00,0
+125,Finance,45,61.0,1,3,6,0.0,Regular budget check,neutral,2024-05-04T00:00:00,1
+126,Personal,480,509.0,1,2,5,-3.0,Procrastinating on this one,negative,2024-05-05T00:00:00,1
+127,Health,60,,0,3,6,,Standard workout,neutral,2024-05-06T00:00:00,0
+128,Personal,120,174.0,1,2,2,-6.0,Regular chore,neutral,2024-05-07T00:00:00,1
+129,Personal,30,,0,3,0,,Personal errand,neutral,2024-05-08T00:00:00,0
+130,Finance,180,15.0,1,2,2,0.0,Anxious about this,negative,2024-05-09T00:00:00,1
+131,Health,60,,0,3,4,,Great way to improve,positive,2024-05-10T00:00:00,0
+132,Work,60,35.0,1,2,3,0.0,Regular project work,neutral,2024-05-11T00:00:00,1
+133,Work,60,35.0,1,1,0,-3.0,Excited to work on this important project!,positive,2024-05-12T00:00:00,1
+134,Personal,30,,0,1,4,,Feeling unmotivated,negative,2024-05-13T00:00:00,0
+135,Finance,180,,0,2,2,,Stressful financial task,negative,2024-05-14T00:00:00,0
+136,Work,30,50.0,1,3,2,0.0,Regular project work,neutral,2024-05-15T00:00:00,1
+137,Health,45,54.0,1,1,4,-1.0,Standard workout,neutral,2024-05-16T00:00:00,1
+138,Work,90,15.0,1,2,1,0.0,Scheduled task,neutral,2024-05-17T00:00:00,1
+139,Health,45,50.0,1,3,5,-4.0,Feeling sluggish,negative,2024-05-18T00:00:00,1
+140,Work,60,41.0,1,2,1,0.0,Difficult project ahead,negative,2024-05-19T00:00:00,1
+141,Work,30,15.0,1,2,4,-3.0,Looking forward to completing this task,positive,2024-05-20T00:00:00,1
+142,Personal,30,46.0,1,3,1,0.0,Personal errand,neutral,2024-05-21T00:00:00,1
+143,Work,90,69.0,1,3,0,1.0,Excited to work on this important project!,positive,2024-05-22T00:00:00,0
+144,Work,30,,0,3,4,,This is overwhelming,negative,2024-05-23T00:00:00,0
+145,Health,30,40.0,1,3,5,4.0,Positive health commitment,positive,2024-05-24T00:00:00,0
+146,Finance,60,68.0,1,1,6,0.0,Good financial decision,positive,2024-05-25T00:00:00,1
+147,Personal,180,197.0,1,2,6,0.0,Motivated to finish this,positive,2024-05-26T00:00:00,1
+148,Finance,30,37.0,1,3,0,-1.0,Regular budget check,neutral,2024-05-27T00:00:00,1
+149,Work,30,58.0,1,2,6,4.0,Regular project work,neutral,2024-05-28T00:00:00,0
+150,Personal,480,464.0,1,2,4,0.0,Feeling unmotivated,negative,2024-05-29T00:00:00,1
+151,Finance,120,203.0,1,3,2,0.0,Financial concerns,negative,2024-05-30T00:00:00,1
+152,Work,60,25.0,1,2,2,-3.0,Regular project work,neutral,2024-05-31T00:00:00,1
+153,Work,180,74.0,1,2,1,0.0,Struggling with motivation,negative,2024-06-01T00:00:00,1
+154,Work,120,200.0,1,3,5,-1.0,Difficult project ahead,negative,2024-06-02T00:00:00,1
+155,Work,240,243.0,1,3,6,-3.0,This will be productive work,positive,2024-06-03T00:00:00,1
+156,Finance,45,43.0,1,2,6,-3.0,Regular budget check,neutral,2024-06-04T00:00:00,1
+157,Health,30,50.0,1,3,5,-1.0,Regular habit,neutral,2024-06-05T00:00:00,1
+158,Health,180,,0,2,2,,Regular habit,neutral,2024-06-06T00:00:00,0
+159,Work,480,479.0,1,2,3,-3.0,This will be productive work,positive,2024-06-07T00:00:00,1
+160,Finance,30,48.0,1,3,4,0.0,Positive steps forward,positive,2024-06-08T00:00:00,1
+161,Health,90,125.0,1,1,6,1.0,Regular habit,neutral,2024-06-09T00:00:00,0
+162,Health,180,302.0,1,1,0,4.0,Regular habit,neutral,2024-06-10T00:00:00,0
+163,Finance,180,293.0,1,3,3,-1.0,Routine bill payment,neutral,2024-06-11T00:00:00,1
+164,Personal,60,120.0,1,3,3,-1.0,Fun activity to look forward to,positive,2024-06-12T00:00:00,1
+165,Health,240,,0,2,6,,Great way to improve,positive,2024-06-13T00:00:00,0
+166,Personal,120,94.0,1,1,0,-2.0,Personal errand,neutral,2024-06-14T00:00:00,1
+167,Work,45,44.0,1,2,0,1.0,Scheduled task,neutral,2024-06-15T00:00:00,0
+168,Work,60,,0,2,1,,Difficult project ahead,negative,2024-06-16T00:00:00,0
+169,Work,120,,0,2,5,,Standard deliverable,neutral,2024-06-17T00:00:00,0
+170,Health,60,58.0,1,2,1,4.0,Great way to improve,positive,2024-06-18T00:00:00,0
+171,Finance,45,65.0,1,3,5,-7.0,Important financial goal,positive,2024-06-19T00:00:00,1
+172,Personal,60,69.0,1,1,6,3.0,Motivated to finish this,positive,2024-06-20T00:00:00,0
+173,Work,60,15.0,1,3,6,5.0,Great opportunity to make progress,positive,2024-06-21T00:00:00,0
+174,Health,180,318.0,1,2,1,5.0,Feeling good about this workout,positive,2024-06-22T00:00:00,0
+175,Finance,240,169.0,1,2,5,2.0,Regular financial task,neutral,2024-06-23T00:00:00,0
+176,Finance,90,,0,3,3,,Regular budget check,neutral,2024-06-24T00:00:00,0
+177,Personal,30,15.0,1,3,2,1.0,Fun activity to look forward to,positive,2024-06-25T00:00:00,0
+178,Health,30,40.0,1,1,6,1.0,Standard workout,neutral,2024-06-26T00:00:00,0
+179,Finance,30,30.0,1,2,4,0.0,Productive planning session,positive,2024-06-27T00:00:00,1
+180,Work,180,229.0,1,2,1,-2.0,Looking forward to completing this task,positive,2024-06-28T00:00:00,1
+181,Personal,180,213.0,1,2,0,1.0,Personal errand,neutral,2024-06-29T00:00:00,0
+182,Work,120,218.0,1,2,3,-3.0,This will be productive work,positive,2024-06-30T00:00:00,1
+183,Personal,180,156.0,1,2,1,-1.0,Regular activity,neutral,2024-07-01T00:00:00,1
+184,Finance,180,244.0,1,2,2,1.0,Positive steps forward,positive,2024-07-02T00:00:00,0
+185,Personal,60,100.0,1,2,2,4.0,Fun activity to look forward to,positive,2024-07-03T00:00:00,0
+186,Work,60,109.0,1,2,5,3.0,Routine work task,neutral,2024-07-04T00:00:00,0
+187,Personal,180,15.0,1,3,2,0.0,Procrastinating on this one,negative,2024-07-05T00:00:00,1
+188,Personal,240,,0,3,6,,Fun activity to look forward to,positive,2024-07-06T00:00:00,0
+189,Personal,45,52.0,1,1,4,-2.0,Feeling unmotivated,negative,2024-07-07T00:00:00,1
+190,Finance,90,40.0,1,2,0,-3.0,Anxious about this,negative,2024-07-08T00:00:00,1
+191,Work,60,61.0,1,1,4,4.0,Scheduled task,neutral,2024-07-09T00:00:00,0
+192,Work,240,230.0,1,2,5,7.0,This is overwhelming,negative,2024-07-10T00:00:00,0
+193,Personal,60,,0,1,0,,Fun activity to look forward to,positive,2024-07-11T00:00:00,0
+194,Finance,180,343.0,1,2,3,-2.0,Good financial decision,positive,2024-07-12T00:00:00,1
+195,Personal,45,43.0,1,1,5,3.0,Motivated to finish this,positive,2024-07-13T00:00:00,0
+196,Health,90,64.0,1,2,5,-4.0,Great way to improve,positive,2024-07-14T00:00:00,1
+197,Health,120,15.0,1,2,2,-5.0,Struggling with commitment,negative,2024-07-15T00:00:00,1
+198,Personal,120,42.0,1,1,4,1.0,Feeling unmotivated,negative,2024-07-16T00:00:00,0
+199,Work,45,31.0,1,2,1,0.0,Scheduled task,neutral,2024-07-17T00:00:00,1
+200,Health,60,110.0,1,2,1,2.0,Positive health commitment,positive,2024-07-18T00:00:00,0
+201,Personal,120,240.0,1,3,5,1.0,Regular chore,neutral,2024-07-19T00:00:00,0
+202,Work,120,128.0,1,1,0,-4.0,Difficult project ahead,negative,2024-07-20T00:00:00,1
+203,Work,480,15.0,1,2,2,-1.0,Excited to work on this important project!,positive,2024-07-21T00:00:00,1
+204,Finance,90,94.0,1,3,1,3.0,Financial concerns,negative,2024-07-22T00:00:00,0
+205,Work,90,76.0,1,2,0,-1.0,Great opportunity to make progress,positive,2024-07-23T00:00:00,1
+206,Work,60,26.0,1,2,6,-6.0,Looking forward to completing this task,positive,2024-07-24T00:00:00,1
+207,Health,90,91.0,1,2,5,-7.0,Feeling sluggish,negative,2024-07-25T00:00:00,1
+208,Personal,180,241.0,1,3,0,1.0,Motivated to finish this,positive,2024-07-26T00:00:00,0
+209,Personal,45,,0,1,1,,Enjoying this personal project,positive,2024-07-27T00:00:00,0
+210,Work,60,79.0,1,3,5,-1.0,Struggling with motivation,negative,2024-07-28T00:00:00,1
+211,Work,30,43.0,1,2,3,1.0,Routine work task,neutral,2024-07-29T00:00:00,0
+212,Health,60,61.0,1,2,5,-4.0,Feeling good about this workout,positive,2024-07-30T00:00:00,1
+213,Health,45,67.0,1,1,1,0.0,Feeling sluggish,negative,2024-07-31T00:00:00,1
+214,Work,30,25.0,1,1,2,1.0,Scheduled task,neutral,2024-08-01T00:00:00,0
+215,Health,45,24.0,1,2,4,1.0,Standard workout,neutral,2024-08-02T00:00:00,0
+216,Work,60,142.0,1,3,6,-5.0,Excited to work on this important project!,positive,2024-08-03T00:00:00,1
+217,Personal,45,117.0,1,3,4,-1.0,Personal errand,neutral,2024-08-04T00:00:00,1
+218,Work,45,,0,1,1,,This will be productive work,positive,2024-08-05T00:00:00,0
+219,Finance,60,59.0,1,2,4,6.0,Regular budget check,neutral,2024-08-06T00:00:00,0
+220,Personal,120,15.0,1,2,5,-1.0,Enjoying this personal project,positive,2024-08-07T00:00:00,1
+221,Work,30,35.0,1,1,4,0.0,Looking forward to completing this task,positive,2024-08-08T00:00:00,1
+222,Personal,120,118.0,1,2,5,3.0,Routine task,neutral,2024-08-09T00:00:00,0
+223,Work,90,106.0,1,1,4,-2.0,This will be productive work,positive,2024-08-10T00:00:00,1
+224,Work,120,111.0,1,3,3,0.0,Regular project work,neutral,2024-08-11T00:00:00,1
+225,Health,60,80.0,1,2,2,3.0,Regular exercise,neutral,2024-08-12T00:00:00,0
+226,Personal,30,15.0,1,3,0,0.0,Looking forward to it,positive,2024-08-13T00:00:00,1
+227,Finance,60,50.0,1,2,5,0.0,Important financial goal,positive,2024-08-14T00:00:00,1
+228,Personal,180,109.0,1,2,1,-1.0,Personal errand,neutral,2024-08-15T00:00:00,1
+229,Finance,180,87.0,1,3,1,1.0,Important financial goal,positive,2024-08-16T00:00:00,0
+230,Finance,60,77.0,1,2,4,0.0,Standard financial review,neutral,2024-08-17T00:00:00,1
+231,Personal,480,,0,1,3,,Procrastinating on this one,negative,2024-08-18T00:00:00,0
+232,Work,60,,0,3,5,,Difficult project ahead,negative,2024-08-19T00:00:00,0
+233,Finance,90,,0,1,6,,Standard financial review,neutral,2024-08-20T00:00:00,0
+234,Finance,60,40.0,1,2,0,-5.0,Regular financial task,neutral,2024-08-21T00:00:00,1
+235,Personal,90,,0,3,6,,Enjoying this personal project,positive,2024-08-22T00:00:00,0
+236,Finance,120,94.0,1,3,1,1.0,Regular financial task,neutral,2024-08-23T00:00:00,0
+237,Personal,180,346.0,1,3,0,2.0,Regular activity,neutral,2024-08-24T00:00:00,0
+238,Personal,30,,0,3,0,,Regular chore,neutral,2024-08-25T00:00:00,0
+239,Health,60,83.0,1,3,1,-2.0,Regular habit,neutral,2024-08-26T00:00:00,1
+240,Personal,60,15.0,1,2,6,3.0,Motivated to finish this,positive,2024-08-27T00:00:00,0
+241,Health,90,64.0,1,2,1,5.0,Routine health task,neutral,2024-08-28T00:00:00,0
+242,Personal,60,,0,3,0,,Routine task,neutral,2024-08-29T00:00:00,0
+243,Personal,120,124.0,1,2,5,3.0,Motivated to finish this,positive,2024-08-30T00:00:00,0
+244,Work,45,,0,1,3,,Excited to work on this important project!,positive,2024-08-31T00:00:00,0
+245,Work,60,78.0,1,2,6,3.0,Excited to work on this important project!,positive,2024-09-01T00:00:00,0
+246,Personal,45,38.0,1,2,1,1.0,Regular activity,neutral,2024-09-02T00:00:00,0
+247,Work,240,137.0,1,2,2,-1.0,Frustrated with this task,negative,2024-09-03T00:00:00,1
+248,Finance,180,65.0,1,1,4,2.0,Good financial decision,positive,2024-09-04T00:00:00,0
+249,Personal,120,222.0,1,3,0,1.0,Motivated to finish this,positive,2024-09-05T00:00:00,0
+250,Finance,240,108.0,1,2,3,-2.0,Stressful financial task,negative,2024-09-06T00:00:00,1
+251,Finance,60,,0,2,5,,Important financial goal,positive,2024-09-07T00:00:00,0
+252,Finance,30,15.0,1,1,6,2.0,Productive planning session,positive,2024-09-08T00:00:00,0
+253,Finance,30,,0,2,5,,Routine bill payment,neutral,2024-09-09T00:00:00,0
+254,Work,120,175.0,1,2,0,1.0,Routine work task,neutral,2024-09-10T00:00:00,0
+255,Work,45,44.0,1,1,1,0.0,Scheduled task,neutral,2024-09-11T00:00:00,1
+256,Work,60,42.0,1,2,6,1.0,Looking forward to completing this task,positive,2024-09-12T00:00:00,0
+257,Personal,45,,0,2,0,,Regular activity,neutral,2024-09-13T00:00:00,0
+258,Finance,120,77.0,1,2,3,0.0,Good financial decision,positive,2024-09-14T00:00:00,1
+259,Finance,60,90.0,1,3,3,-1.0,Stressful financial task,negative,2024-09-15T00:00:00,1
+260,Health,180,,0,2,1,,Routine health task,neutral,2024-09-16T00:00:00,0
+261,Work,60,22.0,1,1,1,-2.0,Routine work task,neutral,2024-09-17T00:00:00,1
+262,Health,120,,0,2,3,,Regular habit,neutral,2024-09-18T00:00:00,0
+263,Finance,90,154.0,1,3,5,1.0,Routine bill payment,neutral,2024-09-19T00:00:00,0
+264,Finance,120,,0,2,1,,Positive steps forward,positive,2024-09-20T00:00:00,0
+265,Work,30,23.0,1,2,3,-1.0,Struggling with motivation,negative,2024-09-21T00:00:00,1
+266,Personal,30,,0,3,6,,Feeling unmotivated,negative,2024-09-22T00:00:00,0
+267,Work,120,,0,3,6,,Scheduled task,neutral,2024-09-23T00:00:00,0
+268,Health,30,36.0,1,2,3,-2.0,Struggling with commitment,negative,2024-09-24T00:00:00,1
+269,Personal,120,155.0,1,2,2,0.0,Looking forward to it,positive,2024-09-25T00:00:00,1
+270,Personal,180,259.0,1,3,4,-1.0,Feeling unmotivated,negative,2024-09-26T00:00:00,1
+271,Health,90,149.0,1,1,5,2.0,Feeling sluggish,negative,2024-09-27T00:00:00,0
+272,Health,120,149.0,1,1,2,-1.0,Feeling good about this workout,positive,2024-09-28T00:00:00,1
+273,Finance,180,198.0,1,2,6,2.0,Good financial decision,positive,2024-09-29T00:00:00,0
+274,Health,120,101.0,1,1,3,2.0,Routine health task,neutral,2024-09-30T00:00:00,0
+275,Health,120,168.0,1,3,2,-4.0,Feeling good about this workout,positive,2024-10-01T00:00:00,1
+276,Finance,60,,0,1,2,,Regular financial task,neutral,2024-10-02T00:00:00,0
+277,Finance,240,342.0,1,3,2,-1.0,Anxious about this,negative,2024-10-03T00:00:00,1
+278,Work,480,768.0,1,3,0,6.0,Great opportunity to make progress,positive,2024-10-04T00:00:00,0
+279,Finance,120,76.0,1,1,0,0.0,Regular financial task,neutral,2024-10-05T00:00:00,1
+280,Personal,60,91.0,1,2,3,-2.0,Procrastinating on this one,negative,2024-10-06T00:00:00,1
+281,Work,60,97.0,1,2,3,0.0,Scheduled task,neutral,2024-10-07T00:00:00,1
+282,Personal,90,39.0,1,3,4,0.0,Motivated to finish this,positive,2024-10-08T00:00:00,1
+283,Work,240,132.0,1,1,3,0.0,Scheduled task,neutral,2024-10-09T00:00:00,1
+284,Work,90,44.0,1,2,3,2.0,This will be productive work,positive,2024-10-10T00:00:00,0
+285,Work,60,,0,3,6,,Regular project work,neutral,2024-10-11T00:00:00,0
+286,Work,30,15.0,1,1,2,-1.0,Frustrated with this task,negative,2024-10-12T00:00:00,1
+287,Work,45,29.0,1,2,4,7.0,Routine work task,neutral,2024-10-13T00:00:00,0
+288,Personal,180,,0,1,0,,Fun activity to look forward to,positive,2024-10-14T00:00:00,0
+289,Work,90,106.0,1,2,4,0.0,Excited to work on this important project!,positive,2024-10-15T00:00:00,1
+290,Finance,180,140.0,1,2,5,0.0,Worried about finances,negative,2024-10-16T00:00:00,1
+291,Health,60,,0,2,4,,Feeling good about this workout,positive,2024-10-17T00:00:00,0
+292,Finance,120,,0,2,4,,Good financial decision,positive,2024-10-18T00:00:00,0
+293,Personal,60,63.0,1,1,1,-1.0,Personal errand,neutral,2024-10-19T00:00:00,1
+294,Health,30,,0,2,3,,Motivated and energized,positive,2024-10-20T00:00:00,0
+295,Work,120,278.0,1,3,1,0.0,Standard deliverable,neutral,2024-10-21T00:00:00,1
+296,Personal,45,61.0,1,1,5,0.0,Fun activity to look forward to,positive,2024-10-22T00:00:00,1
+297,Work,60,37.0,1,2,4,2.0,This is overwhelming,negative,2024-10-23T00:00:00,0
+298,Health,180,162.0,1,2,4,-1.0,Standard workout,neutral,2024-10-24T00:00:00,1
+299,Work,120,226.0,1,2,1,-2.0,Routine work task,neutral,2024-10-25T00:00:00,1
+300,Health,180,24.0,1,1,2,4.0,Standard workout,neutral,2024-10-26T00:00:00,0
+301,Personal,60,78.0,1,1,0,-2.0,Looking forward to it,positive,2024-10-27T00:00:00,1
+302,Personal,60,47.0,1,2,5,-2.0,Dreading this task,negative,2024-10-28T00:00:00,1
+303,Personal,90,101.0,1,3,6,-2.0,Regular chore,neutral,2024-10-29T00:00:00,1
+304,Finance,240,290.0,1,2,2,-5.0,Important financial goal,positive,2024-10-30T00:00:00,1
+305,Health,30,,0,2,4,,Not feeling motivated for exercise,negative,2024-10-31T00:00:00,0
+306,Health,90,15.0,1,3,3,-4.0,Not feeling motivated for exercise,negative,2024-11-01T00:00:00,1
+307,Work,45,59.0,1,2,1,-1.0,Great opportunity to make progress,positive,2024-11-02T00:00:00,1
+308,Personal,60,15.0,1,1,4,2.0,Routine task,neutral,2024-11-03T00:00:00,0
+309,Personal,60,93.0,1,2,4,5.0,Regular chore,neutral,2024-11-04T00:00:00,0
+310,Finance,120,239.0,1,3,6,4.0,Worried about finances,negative,2024-11-05T00:00:00,0
+311,Personal,30,,0,3,3,,Feeling unmotivated,negative,2024-11-06T00:00:00,0
+312,Health,30,43.0,1,2,5,-5.0,Feeling good about this workout,positive,2024-11-07T00:00:00,1
+313,Personal,60,105.0,1,3,0,4.0,Feeling unmotivated,negative,2024-11-08T00:00:00,0
+314,Personal,90,52.0,1,2,6,3.0,Feeling unmotivated,negative,2024-11-09T00:00:00,0
+315,Health,60,52.0,1,3,5,2.0,Reluctant to start,negative,2024-11-10T00:00:00,0
+316,Work,180,117.0,1,1,5,3.0,Great opportunity to make progress,positive,2024-11-11T00:00:00,0
+317,Finance,120,,0,2,1,,Regular financial task,neutral,2024-11-12T00:00:00,0
+318,Finance,30,40.0,1,2,4,1.0,Productive planning session,positive,2024-11-13T00:00:00,0
+319,Work,180,217.0,1,3,6,2.0,Regular project work,neutral,2024-11-14T00:00:00,0
+320,Personal,60,54.0,1,2,3,-1.0,Regular chore,neutral,2024-11-15T00:00:00,1
+321,Personal,30,34.0,1,1,1,2.0,Dreading this task,negative,2024-11-16T00:00:00,0
+322,Personal,30,15.0,1,1,6,-2.0,Routine task,neutral,2024-11-17T00:00:00,1
+323,Personal,60,,0,1,0,,Personal errand,neutral,2024-11-18T00:00:00,0
+324,Work,60,49.0,1,2,5,1.0,Struggling with motivation,negative,2024-11-19T00:00:00,0
+325,Personal,90,44.0,1,3,1,2.0,Dreading this task,negative,2024-11-20T00:00:00,0
+326,Health,90,46.0,1,2,6,-2.0,Positive health commitment,positive,2024-11-21T00:00:00,1
+327,Personal,120,232.0,1,3,0,-1.0,Enjoying this personal project,positive,2024-11-22T00:00:00,1
+328,Work,180,181.0,1,1,4,0.0,Difficult project ahead,negative,2024-11-23T00:00:00,1
+329,Finance,240,88.0,1,3,5,1.0,Positive steps forward,positive,2024-11-24T00:00:00,0
+330,Health,60,56.0,1,2,6,2.0,Struggling with commitment,negative,2024-11-25T00:00:00,0
+331,Health,120,209.0,1,3,4,6.0,Not feeling motivated for exercise,negative,2024-11-26T00:00:00,0
+332,Work,60,47.0,1,2,2,-4.0,This will be productive work,positive,2024-11-27T00:00:00,1
+333,Work,120,109.0,1,1,4,4.0,Looking forward to completing this task,positive,2024-11-28T00:00:00,0
+334,Health,90,,0,3,6,,Routine health task,neutral,2024-11-29T00:00:00,0
+335,Work,120,78.0,1,1,4,3.0,Regular project work,neutral,2024-11-30T00:00:00,0
+336,Personal,30,,0,2,5,,Regular chore,neutral,2024-12-01T00:00:00,0
+337,Health,30,24.0,1,3,1,0.0,Regular exercise,neutral,2024-12-02T00:00:00,1
+338,Finance,30,15.0,1,2,3,0.0,Anxious about this,negative,2024-12-03T00:00:00,1
+339,Finance,45,34.0,1,2,3,2.0,Positive steps forward,positive,2024-12-04T00:00:00,0
+340,Health,60,74.0,1,1,1,1.0,Regular habit,neutral,2024-12-05T00:00:00,0
+341,Health,90,,0,2,2,,Motivated and energized,positive,2024-12-06T00:00:00,0
+342,Finance,120,15.0,1,3,2,-2.0,Regular financial task,neutral,2024-12-07T00:00:00,1
+343,Personal,60,65.0,1,2,0,-1.0,Looking forward to it,positive,2024-12-08T00:00:00,1
+344,Finance,90,156.0,1,2,1,0.0,Positive steps forward,positive,2024-12-09T00:00:00,1
+345,Work,120,53.0,1,2,3,0.0,This will be productive work,positive,2024-12-10T00:00:00,1
+346,Health,60,52.0,1,2,6,1.0,Positive health commitment,positive,2024-12-11T00:00:00,0
+347,Personal,240,51.0,1,2,0,0.0,Feeling unmotivated,negative,2024-12-12T00:00:00,1
+348,Personal,90,66.0,1,2,5,0.0,Procrastinating on this one,negative,2024-12-13T00:00:00,1
+349,Personal,60,86.0,1,1,4,0.0,Fun activity to look forward to,positive,2024-12-14T00:00:00,1
+350,Work,120,,0,3,3,,Difficult project ahead,negative,2024-12-15T00:00:00,0
+351,Finance,480,649.0,1,3,2,2.0,Positive steps forward,positive,2024-12-16T00:00:00,0
+352,Personal,30,,0,1,4,,Procrastinating on this one,negative,2024-12-17T00:00:00,0
+353,Work,90,85.0,1,3,6,-3.0,Great opportunity to make progress,positive,2024-12-18T00:00:00,1
+354,Health,240,320.0,1,3,4,1.0,Feeling good about this workout,positive,2024-12-19T00:00:00,0
+355,Finance,45,15.0,1,3,1,1.0,Regular budget check,neutral,2024-12-20T00:00:00,0
+356,Health,45,64.0,1,2,3,0.0,Great way to improve,positive,2024-12-21T00:00:00,1
+357,Health,480,,0,3,2,,Motivated and energized,positive,2024-12-22T00:00:00,0
+358,Health,90,,0,2,4,,Standard workout,neutral,2024-12-23T00:00:00,0
+359,Personal,45,45.0,1,2,0,-2.0,Fun activity to look forward to,positive,2024-12-24T00:00:00,1
+360,Work,120,102.0,1,1,2,-4.0,Scheduled task,neutral,2024-12-25T00:00:00,1
+361,Personal,30,,0,3,4,,Regular chore,neutral,2024-12-26T00:00:00,0
+362,Health,60,55.0,1,2,4,-2.0,Routine health task,neutral,2024-12-27T00:00:00,1
+363,Finance,60,29.0,1,2,2,-7.0,Financial concerns,negative,2024-12-28T00:00:00,1
+364,Health,120,,0,2,1,,Reluctant to start,negative,2024-12-29T00:00:00,0
+365,Work,30,35.0,1,2,4,0.0,Frustrated with this task,negative,2024-12-30T00:00:00,1
+366,Work,90,57.0,1,2,2,-3.0,Struggling with motivation,negative,2024-01-01T00:00:00,1
+367,Health,60,79.0,1,1,4,4.0,Routine health task,neutral,2024-01-02T00:00:00,0
+368,Personal,120,92.0,1,2,2,1.0,Dreading this task,negative,2024-01-03T00:00:00,0
+369,Health,120,49.0,1,2,6,0.0,Routine health task,neutral,2024-01-04T00:00:00,1
+370,Finance,120,147.0,1,1,0,0.0,Productive planning session,positive,2024-01-05T00:00:00,1
+371,Finance,30,51.0,1,2,2,0.0,Important financial goal,positive,2024-01-06T00:00:00,1
+372,Health,120,,0,3,6,,Feeling good about this workout,positive,2024-01-07T00:00:00,0
+373,Personal,30,56.0,1,2,0,-3.0,Feeling unmotivated,negative,2024-01-08T00:00:00,1
+374,Work,120,32.0,1,3,6,-5.0,Scheduled task,neutral,2024-01-09T00:00:00,1
+375,Finance,240,299.0,1,2,2,-4.0,Standard financial review,neutral,2024-01-10T00:00:00,1
+376,Personal,240,197.0,1,2,0,0.0,Looking forward to it,positive,2024-01-11T00:00:00,1
+377,Finance,240,15.0,1,3,2,-3.0,Anxious about this,negative,2024-01-12T00:00:00,1
+378,Work,60,23.0,1,3,2,-4.0,Excited to work on this important project!,positive,2024-01-13T00:00:00,1
+379,Work,60,76.0,1,1,3,-4.0,Regular project work,neutral,2024-01-14T00:00:00,1
+380,Work,120,173.0,1,1,0,-3.0,Great opportunity to make progress,positive,2024-01-15T00:00:00,1
+381,Health,90,156.0,1,3,6,0.0,Not feeling motivated for exercise,negative,2024-01-16T00:00:00,1
+382,Finance,60,,0,3,0,,Stressful financial task,negative,2024-01-17T00:00:00,0
+383,Personal,45,79.0,1,2,0,-1.0,Fun activity to look forward to,positive,2024-01-18T00:00:00,1
+384,Finance,90,151.0,1,1,1,0.0,Routine bill payment,neutral,2024-01-19T00:00:00,1
+385,Health,45,84.0,1,2,2,-1.0,Routine health task,neutral,2024-01-20T00:00:00,1
+386,Work,240,317.0,1,1,5,-3.0,This will be productive work,positive,2024-01-21T00:00:00,1
+387,Health,180,229.0,1,2,5,1.0,Routine health task,neutral,2024-01-22T00:00:00,0
+388,Work,90,112.0,1,1,2,0.0,Difficult project ahead,negative,2024-01-23T00:00:00,1
+389,Work,45,21.0,1,3,6,0.0,This is overwhelming,negative,2024-01-24T00:00:00,1
+390,Health,90,104.0,1,3,1,-4.0,Regular habit,neutral,2024-01-25T00:00:00,1
+391,Health,180,123.0,1,1,1,-2.0,Feeling good about this workout,positive,2024-01-26T00:00:00,1
+392,Personal,90,,0,3,1,,Feeling unmotivated,negative,2024-01-27T00:00:00,0
+393,Health,60,,0,2,2,,Regular exercise,neutral,2024-01-28T00:00:00,0
+394,Health,90,,0,3,5,,Feeling sluggish,negative,2024-01-29T00:00:00,0
+395,Work,240,,0,3,1,,Frustrated with this task,negative,2024-01-30T00:00:00,0
+396,Personal,45,31.0,1,2,3,5.0,Motivated to finish this,positive,2024-01-31T00:00:00,0
+397,Finance,90,110.0,1,2,5,4.0,Regular financial task,neutral,2024-02-01T00:00:00,0
+398,Health,240,270.0,1,2,1,-1.0,Routine health task,neutral,2024-02-02T00:00:00,1
+399,Personal,90,,0,1,2,,Fun activity to look forward to,positive,2024-02-03T00:00:00,0
+400,Work,45,66.0,1,2,6,2.0,This will be productive work,positive,2024-02-04T00:00:00,0
+401,Work,45,21.0,1,3,4,-3.0,Standard deliverable,neutral,2024-02-05T00:00:00,1
+402,Finance,30,15.0,1,3,2,-1.0,Regular financial task,neutral,2024-02-06T00:00:00,1
+403,Personal,60,97.0,1,3,5,6.0,Fun activity to look forward to,positive,2024-02-07T00:00:00,0
+404,Health,120,65.0,1,1,6,4.0,Not feeling motivated for exercise,negative,2024-02-08T00:00:00,0
+405,Personal,60,43.0,1,3,5,0.0,Looking forward to it,positive,2024-02-09T00:00:00,1
+406,Health,90,109.0,1,2,5,-1.0,Positive health commitment,positive,2024-02-10T00:00:00,1
+407,Health,90,,0,3,0,,Routine health task,neutral,2024-02-11T00:00:00,0
+408,Work,120,67.0,1,2,2,1.0,Routine work task,neutral,2024-02-12T00:00:00,0
+409,Personal,240,,0,1,6,,Enjoying this personal project,positive,2024-02-13T00:00:00,0
+410,Work,60,,0,2,6,,This is overwhelming,negative,2024-02-14T00:00:00,0
+411,Work,90,112.0,1,3,4,2.0,Scheduled task,neutral,2024-02-15T00:00:00,0
+412,Personal,30,,0,2,0,,Not looking forward to this,negative,2024-02-16T00:00:00,0
+413,Health,60,102.0,1,1,4,1.0,Feeling sluggish,negative,2024-02-17T00:00:00,0
+414,Health,60,,0,1,2,,Positive health commitment,positive,2024-02-18T00:00:00,0
+415,Finance,60,,0,1,3,,Regular financial task,neutral,2024-02-19T00:00:00,0
+416,Personal,180,112.0,1,2,4,-5.0,Enjoying this personal project,positive,2024-02-20T00:00:00,1
+417,Personal,30,39.0,1,2,2,-1.0,Looking forward to it,positive,2024-02-21T00:00:00,1
+418,Health,180,,0,2,0,,Great way to improve,positive,2024-02-22T00:00:00,0
+419,Personal,90,,0,3,6,,Regular chore,neutral,2024-02-23T00:00:00,0
+420,Work,45,52.0,1,1,2,-1.0,Frustrated with this task,negative,2024-02-24T00:00:00,1
+421,Personal,120,85.0,1,3,1,0.0,Regular activity,neutral,2024-02-25T00:00:00,1
+422,Finance,120,176.0,1,2,2,1.0,Stressful financial task,negative,2024-02-26T00:00:00,0
+423,Finance,120,31.0,1,3,1,-2.0,Stressful financial task,negative,2024-02-27T00:00:00,1
+424,Personal,60,114.0,1,3,6,3.0,Enjoying this personal project,positive,2024-02-28T00:00:00,0
+425,Work,60,86.0,1,3,2,-4.0,Standard deliverable,neutral,2024-02-29T00:00:00,1
+426,Health,120,164.0,1,3,3,2.0,Great way to improve,positive,2024-03-01T00:00:00,0
+427,Work,60,84.0,1,2,2,1.0,Difficult project ahead,negative,2024-03-02T00:00:00,0
+428,Personal,45,70.0,1,2,6,1.0,Enjoying this personal project,positive,2024-03-03T00:00:00,0
+429,Work,30,,0,1,2,,This is overwhelming,negative,2024-03-04T00:00:00,0
+430,Finance,30,66.0,1,2,4,-3.0,Productive planning session,positive,2024-03-05T00:00:00,1
+431,Health,120,15.0,1,2,2,1.0,Motivated and energized,positive,2024-03-06T00:00:00,0
+432,Personal,120,64.0,1,3,1,-1.0,Regular chore,neutral,2024-03-07T00:00:00,1
+433,Work,90,97.0,1,3,2,0.0,Routine work task,neutral,2024-03-08T00:00:00,1
+434,Health,90,75.0,1,2,3,2.0,Standard workout,neutral,2024-03-09T00:00:00,0
+435,Work,480,802.0,1,3,0,1.0,Scheduled task,neutral,2024-03-10T00:00:00,0
+436,Health,60,67.0,1,3,2,1.0,Regular exercise,neutral,2024-03-11T00:00:00,0
+437,Personal,45,72.0,1,2,3,5.0,Enjoying this personal project,positive,2024-03-12T00:00:00,0
+438,Health,240,260.0,1,2,2,-1.0,Regular habit,neutral,2024-03-13T00:00:00,1
+439,Finance,240,98.0,1,3,4,9.0,Regular financial task,neutral,2024-03-14T00:00:00,0
+440,Personal,30,23.0,1,2,3,0.0,Looking forward to it,positive,2024-03-15T00:00:00,1
+441,Personal,90,,0,1,6,,Routine task,neutral,2024-03-16T00:00:00,0
+442,Work,180,247.0,1,3,2,0.0,Standard deliverable,neutral,2024-03-17T00:00:00,1
+443,Work,60,61.0,1,1,6,4.0,Frustrated with this task,negative,2024-03-18T00:00:00,0
+444,Health,120,59.0,1,2,1,0.0,Positive health commitment,positive,2024-03-19T00:00:00,1
+445,Finance,30,,0,1,5,,Productive planning session,positive,2024-03-20T00:00:00,0
+446,Finance,45,54.0,1,1,3,-3.0,Financial concerns,negative,2024-03-21T00:00:00,1
+447,Work,60,65.0,1,2,6,0.0,Looking forward to completing this task,positive,2024-03-22T00:00:00,1
+448,Personal,120,43.0,1,3,1,1.0,Regular activity,neutral,2024-03-23T00:00:00,0
+449,Finance,60,34.0,1,2,6,0.0,Good financial decision,positive,2024-03-24T00:00:00,1
+450,Personal,60,43.0,1,2,3,-3.0,Feeling unmotivated,negative,2024-03-25T00:00:00,1
+451,Personal,90,77.0,1,2,1,2.0,Personal errand,neutral,2024-03-26T00:00:00,0
+452,Health,120,,0,2,6,,Standard workout,neutral,2024-03-27T00:00:00,0
+453,Work,240,,0,2,0,,Great opportunity to make progress,positive,2024-03-28T00:00:00,0
+454,Work,60,23.0,1,2,0,1.0,Standard deliverable,neutral,2024-03-29T00:00:00,0
+455,Personal,180,196.0,1,1,5,0.0,Procrastinating on this one,negative,2024-03-30T00:00:00,1
+456,Finance,240,80.0,1,3,2,0.0,Financial concerns,negative,2024-03-31T00:00:00,1
+457,Health,120,,0,2,6,,Positive health commitment,positive,2024-04-01T00:00:00,0
+458,Work,45,67.0,1,3,4,4.0,This will be productive work,positive,2024-04-02T00:00:00,0
+459,Work,60,109.0,1,2,4,0.0,Frustrated with this task,negative,2024-04-03T00:00:00,1
+460,Health,45,24.0,1,2,2,2.0,Routine health task,neutral,2024-04-04T00:00:00,0
+461,Personal,120,,0,2,1,,Enjoying this personal project,positive,2024-04-05T00:00:00,0
+462,Personal,30,22.0,1,1,3,-3.0,Regular chore,neutral,2024-04-06T00:00:00,1
+463,Personal,30,,0,3,0,,Not looking forward to this,negative,2024-04-07T00:00:00,0
+464,Finance,60,79.0,1,1,6,4.0,Financial concerns,negative,2024-04-08T00:00:00,0
+465,Finance,120,106.0,1,3,1,4.0,Important financial goal,positive,2024-04-09T00:00:00,0
+466,Work,120,83.0,1,2,6,0.0,Excited to work on this important project!,positive,2024-04-10T00:00:00,1
+467,Finance,30,39.0,1,2,2,0.0,Anxious about this,negative,2024-04-11T00:00:00,1
+468,Finance,60,57.0,1,3,2,-1.0,Regular financial task,neutral,2024-04-12T00:00:00,1
+469,Health,60,,0,2,3,,Struggling with commitment,negative,2024-04-13T00:00:00,0
+470,Personal,120,41.0,1,3,2,-3.0,Procrastinating on this one,negative,2024-04-14T00:00:00,1
+471,Personal,90,15.0,1,3,6,0.0,Looking forward to it,positive,2024-04-15T00:00:00,1
+472,Health,240,248.0,1,1,5,-8.0,Feeling good about this workout,positive,2024-04-16T00:00:00,1
+473,Personal,60,43.0,1,2,2,-2.0,Motivated to finish this,positive,2024-04-17T00:00:00,1
+474,Health,120,,0,2,3,,Struggling with commitment,negative,2024-04-18T00:00:00,0
+475,Health,30,15.0,1,2,1,-1.0,Regular exercise,neutral,2024-04-19T00:00:00,1
+476,Finance,120,69.0,1,1,5,0.0,Good financial decision,positive,2024-04-20T00:00:00,1
+477,Personal,90,95.0,1,2,5,0.0,Regular chore,neutral,2024-04-21T00:00:00,1
+478,Health,180,257.0,1,3,6,-2.0,Regular habit,neutral,2024-04-22T00:00:00,1
+479,Work,60,99.0,1,1,1,-3.0,Excited to work on this important project!,positive,2024-04-23T00:00:00,1
+480,Personal,30,66.0,1,2,0,2.0,Dreading this task,negative,2024-04-24T00:00:00,0
+481,Finance,120,,0,3,4,,Productive planning session,positive,2024-04-25T00:00:00,0
+482,Personal,30,17.0,1,3,6,2.0,Looking forward to it,positive,2024-04-26T00:00:00,0
+483,Work,45,15.0,1,2,5,1.0,This is overwhelming,negative,2024-04-27T00:00:00,0
+484,Work,180,144.0,1,1,5,1.0,Excited to work on this important project!,positive,2024-04-28T00:00:00,0
+485,Personal,60,46.0,1,2,4,1.0,Personal errand,neutral,2024-04-29T00:00:00,0
+486,Health,60,40.0,1,3,1,0.0,Feeling good about this workout,positive,2024-04-30T00:00:00,1
+487,Personal,45,48.0,1,2,5,0.0,Feeling unmotivated,negative,2024-05-01T00:00:00,1
+488,Finance,90,136.0,1,2,2,4.0,Regular budget check,neutral,2024-05-02T00:00:00,0
+489,Finance,90,15.0,1,3,3,-2.0,Routine bill payment,neutral,2024-05-03T00:00:00,1
+490,Finance,30,15.0,1,2,3,-1.0,Financial concerns,negative,2024-05-04T00:00:00,1
+491,Work,90,65.0,1,2,6,0.0,Routine work task,neutral,2024-05-05T00:00:00,1
+492,Health,180,303.0,1,2,1,4.0,Positive health commitment,positive,2024-05-06T00:00:00,0
+493,Work,60,94.0,1,3,5,0.0,Regular project work,neutral,2024-05-07T00:00:00,1
+494,Work,60,54.0,1,2,1,0.0,Routine work task,neutral,2024-05-08T00:00:00,1
+495,Personal,60,57.0,1,2,4,1.0,Dreading this task,negative,2024-05-09T00:00:00,0
+496,Personal,30,52.0,1,2,1,-4.0,Looking forward to it,positive,2024-05-10T00:00:00,1
+497,Finance,120,146.0,1,2,6,-3.0,Standard financial review,neutral,2024-05-11T00:00:00,1
+498,Personal,30,,0,3,1,,Enjoying this personal project,positive,2024-05-12T00:00:00,0
+499,Personal,30,53.0,1,1,3,-1.0,Fun activity to look forward to,positive,2024-05-13T00:00:00,1
+500,Work,60,51.0,1,3,5,-1.0,Excited to work on this important project!,positive,2024-05-14T00:00:00,1

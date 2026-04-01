@@ -1,0 +1,61 @@
+HOW TO RUN THE SERVICES
+=======================
+
+STEP 1: OPEN FIRST POWERSHELL TERMINAL
+---------------------------------------
+Run this command:
+
+cd c:\SmartTaskManager\SmartTaskManager.ML
+c:/SmartTaskManager/.venv/Scripts/python.exe service.py
+
+Wait until you see:
+Uvicorn running on http://127.0.0.1:8000
+
+Then leave it running.
+
+
+STEP 2: OPEN SECOND POWERSHELL TERMINAL 
+----------------------------------------
+Run this command in a NEW terminal:
+
+cd c:\SmartTaskManager
+dotnet run --project .\SmartTaskManager.Api\SmartTaskManager.Api.csproj
+
+Wait until you see:
+Now listening on: http://localhost:5000
+
+Then leave it running.
+
+
+STEP 3: OPEN BROWSER
+--------------------
+Go to this URL in your browser:
+
+http://localhost:5000/swagger/index.html
+
+
+STEP 4: TEST ENDPOINTS
+----------------------
+Use the REQUEST_BODIES.json file to copy the payloads.
+
+There are 4 endpoints:
+1. POST /ml/risk-score
+2. POST /ml/predict-duration
+3. POST /ml/sentiment
+4. POST /ml/batch-risk-score
+
+For each endpoint:
+- Click on it in Swagger
+- Click "Try it out"
+- Copy the request body from REQUEST_BODIES.json
+- Paste into the request body field
+- Click "Execute"
+- See the response
+
+
+TROUBLESHOOTING
+---------------
+If you get connection refused error:
+- Make sure Terminal 1 (ML service) is running first
+- Then start Terminal 2 (API service)
+- Both must be running at the same time

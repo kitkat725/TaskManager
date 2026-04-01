@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SmartTaskManager.Api/SmartTaskManager.Api.csproj" />
+  <Project Path="SmartTaskManager.ConsoleApp/SmartTaskManager.ConsoleApp.csproj" />
+  <Project Path="SmartTaskManager.Core/SmartTaskManager.Core.csproj" />
+</Solution>

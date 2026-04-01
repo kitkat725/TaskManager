@@ -1,0 +1,94 @@
+{
+  "ENDPOINTS": {
+    "1_RISK_SCORE": {
+      "endpoint": "POST /ml/risk-score",
+      "description": "Predicts task completion risk (0-100 score)",
+      "requestBody": {
+        "id": 1,
+        "taskType": "WorkTask",
+        "title": "Complete quarterly report",
+        "description": "Urgent deadline approaching",
+        "category": "Work",
+        "dueDate": "2026-04-15T00:00:00",
+        "estimatedDurationMinutes": 120,
+        "priority": 1,
+        "notes": "Must complete by Friday",
+        "createdDate": "2026-03-31T00:00:00"
+      }
+    },
+    "2_DURATION_PREDICTION": {
+      "endpoint": "POST /ml/predict-duration",
+      "description": "Predicts actual task duration in minutes",
+      "requestBody": {
+        "id": 2,
+        "taskType": "PersonalTask",
+        "title": "Home project",
+        "description": "Fix the garage door",
+        "category": "Personal",
+        "dueDate": "2026-04-20T00:00:00",
+        "estimatedDurationMinutes": 60,
+        "priority": 2,
+        "notes": "Spring maintenance",
+        "createdDate": "2026-03-31T00:00:00"
+      }
+    },
+    "3_SENTIMENT_ANALYSIS": {
+      "endpoint": "POST /ml/sentiment",
+      "description": "Analyzes sentiment of task notes",
+      "requestBody": {
+        "id": 3,
+        "taskType": "WorkTask",
+        "title": "Team meeting",
+        "description": "Excited to present!",
+        "category": "Work",
+        "dueDate": "2026-04-10T00:00:00",
+        "estimatedDurationMinutes": 45,
+        "priority": 1,
+        "notes": "Looking forward to feedback",
+        "createdDate": "2026-03-31T00:00:00"
+      }
+    },
+    "4_BATCH_RISK_SCORE": {
+      "endpoint": "POST /ml/batch-risk-score",
+      "description": "Predicts risk for multiple tasks at once (ARRAY)",
+      "requestBody": [
+        {
+          "id": 10,
+          "taskType": "WorkTask",
+          "title": "Task 10",
+          "description": "Important task",
+          "category": "Work",
+          "dueDate": "2026-04-15T00:00:00",
+          "estimatedDurationMinutes": 90,
+          "priority": 1,
+          "notes": "High priority",
+          "createdDate": "2026-03-31T00:00:00"
+        },
+        {
+          "id": 20,
+          "taskType": "PersonalTask",
+          "title": "Task 20",
+          "description": "Personal task",
+          "category": "Personal",
+          "dueDate": "2026-04-20T00:00:00",
+          "estimatedDurationMinutes": 60,
+          "priority": 3,
+          "notes": "Low priority",
+          "createdDate": "2026-03-31T00:00:00"
+        }
+      ]
+    }
+  },
+  "REQUIRED_FIELDS": {
+    "id": "integer",
+    "taskType": "string (WorkTask or PersonalTask)",
+    "title": "string",
+    "description": "string",
+    "category": "string (Work, Personal, Health, Finance)",
+    "dueDate": "datetime",
+    "estimatedDurationMinutes": "integer",
+    "priority": "integer (1=High, 2=Medium, 3=Low)",
+    "notes": "string (optional)",
+    "createdDate": "datetime"
+  }
+}
